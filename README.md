@@ -4,7 +4,7 @@ A comprehensive digital repository of UK Year 6 SATs mathematics questions from 
 
 ## 🚀 Live
 
-Visit the live site: [https://Rbeadle21.github.io/Yr6-sats-question-bank/](https://Rbeadle21.github.io/Yr6-sats-question-bank/)
+Visit the live site: [https://Rbeadle21.github.io/Yr6-sats-question-bank/](https://scriptworkstudio.github.io/Yr6-sats-question-bank/)
 
 ## 🌟 Features
 
